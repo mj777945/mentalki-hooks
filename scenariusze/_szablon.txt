@@ -1,0 +1,21 @@
+SZABLON SCENARIUSZA - @mentalkipl
+
+Zasady:
+- czysty tekst do wklejenia w ElevenLabs (bez nawiasow, emoji i opisow scen w tekscie lektora)
+- dlugosc ok. 1:00-1:15 (ok. 160-190 slow)
+- struktura wzorowana na @the.lnner.lens
+- krotka reklama poradnika "Zrozum siebie" wpleciona w srodek filmu
+- zdania krotkie, latwe do pokazania ludzikami w Canvie
+
+Nazwa pliku: RRRR-MM-DD_temat.txt
+
+=== TYTUL / TEMAT ===
+
+
+=== LEKTOR (wklej do ElevenLabs) ===
+
+
+=== SCENY (dla Canvy, opcjonalnie) ===
+1.
+2.
+3.
