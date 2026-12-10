@@ -19,3 +19,10 @@ Krótkie wpisy po każdej zmianie, bez liczb sprzedaży (repo jest publiczne).
 - Szkic artykułu w Shopify (nieopublikowany): „Boisz się oceny innych? Dlaczego tak bardzo przejmujesz się tym, co myślą ludzie” (`lek-przed-ocena-co-pomysla-inni`), z linkiem do poradnika i do 2 innych artykułów.
 - `pomysly.md`: 3 nowe pomysły (darmowy test wyżej na stronie, seria „mity psychologiczne”, płatne Pakiety na TikToku).
 - Zadanie dla szefa: przypięte komentarze o końcu promocji (czwartek 10.12) i decyzja o cenie po promocji.
+
+## 2026-12-10
+- Analiza sprzedaży, ruchu i lejka w Shopify zrobiona (liczby tylko w raporcie dla szefa). Zauważone: w sklepie są już 3 produkty (doszedł poradnik „Stop Overthinking” i pakiet), a w AGENT.md wciąż jest „jeden produkt”.
+- Nowe scenariusze: `2026-12-10_postanowienia-noworoczne.txt` (na 27.12–1.01), `2026-12-10_odkladanie-snu.txt` (prokrastynacja snu), `2026-12-10_mit-introwertyk.txt` (seria „Mity psychologiczne”, odc. 1). Źródła pod scenariuszami.
+- Szkic artykułu w Shopify (nieopublikowany): „Ciągle odkładasz wszystko na później? Dlaczego prokrastynujesz i jak przestać” (`dlaczego-odkladam-wszystko-na-pozniej-prokrastynacja`), z linkiem do poradnika i do 2 innych artykułów.
+- `pomysly.md`: 2 nowe pomysły (kampania „Nowy rok na serio”, linki do „Stop Overthinking” w artykułach); seria „Mity psychologiczne” ruszyła.
+- Zadanie dla szefa: przejrzeć i opublikować 3 czekające szkice artykułów.
